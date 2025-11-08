@@ -1,0 +1,12 @@
+Nov 07, 2025 1:33:22 PM com.app.process.LoggerExample main
+INFO: Application started
+Nov 07, 2025 1:33:22 PM com.app.process.LoggerExample main
+WARNING: This is a warning
+Nov 07, 2025 1:33:22 PM com.app.process.LoggerExample main
+SEVERE: Critical error occurred
+Nov 07, 2025 2:55:53 PM com.app.process.LoggerExample main
+INFO: Application started
+Nov 07, 2025 2:55:53 PM com.app.process.LoggerExample main
+WARNING: This is a warning
+Nov 07, 2025 2:55:53 PM com.app.process.LoggerExample main
+SEVERE: Critical error occurred
